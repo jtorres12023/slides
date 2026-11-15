@@ -80,6 +80,12 @@
       path: 'assets/decks/nov8-ezekiel-new-spirit.js'
     },
     {
+      id: 'nov15-daniel-deliver',
+      title: 'There Is No Other God That Can Deliver',
+      description: 'November 15 scripture-reading slides for Daniel 1-7.',
+      path: 'assets/decks/nov15-daniel-deliver.js'
+    },
+    {
       id: 'march1',
       title: 'Is Any Thing Too Hard for the Lord?',
       description: 'Slides from Genesis 17 and Genesis 22.',
