@@ -575,6 +575,63 @@
             background: rgba(0, 0, 0, 0);
         }
 
+        @media print {
+            @page {
+                size: landscape;
+                margin: 0.35in;
+            }
+
+            body {
+                background: #ffffff;
+                overflow: visible;
+            }
+
+            .presentation-container {
+                width: 100%;
+                height: auto;
+                overflow: visible;
+            }
+
+            .slide {
+                position: relative;
+                display: flex;
+                width: 100%;
+                height: 7.75in;
+                min-height: 7.75in;
+                opacity: 1;
+                transform: none;
+                page-break-after: always;
+                break-after: page;
+                background: #f4f1eb !important;
+            }
+
+            .slide:last-child {
+                page-break-after: auto;
+                break-after: auto;
+            }
+
+            .slide::before {
+                display: none;
+            }
+
+            .slide-content {
+                max-height: none;
+                overflow: visible;
+                background: #ffffff;
+                box-shadow: none;
+                border: 1px solid #d6dce8;
+            }
+
+            .slide-counter-wrap,
+            .navigation-hint,
+            .deck-controller,
+            .deck-manager,
+            .spinner-fab,
+            .spinner-panel {
+                display: none !important;
+            }
+        }
+
         .spinner-panel {
             position: fixed;
             right: 20px;

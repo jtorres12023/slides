@@ -86,6 +86,12 @@
       path: 'assets/decks/nov15-daniel-deliver.js'
     },
     {
+      id: 'nov22-hosea-joel',
+      title: 'I Will Love Them Freely',
+      description: 'November 22 print-ready scripture passages for Hosea, Joel, and Mosiah 18.',
+      path: 'assets/decks/nov22-hosea-joel.js'
+    },
+    {
       id: 'march1',
       title: 'Is Any Thing Too Hard for the Lord?',
       description: 'Slides from Genesis 17 and Genesis 22.',
