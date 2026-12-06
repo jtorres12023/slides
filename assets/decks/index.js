@@ -92,6 +92,12 @@
       path: 'assets/decks/nov22-hosea-joel.js'
     },
     {
+      id: 'dec6-mercy',
+      title: 'He Delighteth in Mercy',
+      description: 'December 6 scripture-reading slides for Micah, Nahum, Habakkuk, and Zephaniah.',
+      path: 'assets/decks/dec6-mercy.js'
+    },
+    {
       id: 'march1',
       title: 'Is Any Thing Too Hard for the Lord?',
       description: 'Slides from Genesis 17 and Genesis 22.',
