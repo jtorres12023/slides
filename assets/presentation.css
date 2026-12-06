@@ -48,6 +48,10 @@
             transition: opacity 0.6s ease;
         }
 
+        .slide.background-only::before {
+            background: transparent;
+        }
+
         .slide.active {
             opacity: 1;
             transform: translateY(0);

@@ -5,9 +5,11 @@
     id: 'dec6-mercy',
     title: 'He Delighteth in Mercy',
     backgroundImages: [
-      'assets/image1.jpg'
+      'assets/dec6-bethlehem-twilight-background.png'
     ],
     slidesHtml: `
+      <div class="slide background-only" aria-label="Bethlehem at twilight"></div>
+
       <div class="slide">
         <div class="slide-content" style="max-width: 1220px; width: 84vw; padding: 34px 44px;">
           <h1>God Will Lift Us Up</h1>
